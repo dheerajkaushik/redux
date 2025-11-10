@@ -4,12 +4,8 @@ Absolutely! Here is the README.md content formatted with <br> tags where appropr
 <br> 
 🛠️ Tech Stack & Required SkillsThis project was built to showcase proficiency in the following technologies:
 <br> 
-Category,Technology,Purpose
-View Layer,"React.js (Functional Components, Hooks)",UI composition and lifecycle management.
-State Management,Redux Toolkit (RTK),"Predictable, centralized state for the counter value."
-Styling,Tailwind CSS,Utility-first CSS for responsive and modern design.
-Language,JavaScript (ES6+),"Core application logic, including arrow functions and destructuring."
-Data Flow,Redux Thunk (Built-in to RTK),(Implicitly available) for handling asynchronous logic if needed.
+<img width="846" height="375" alt="image" src="https://github.com/user-attachments/assets/36763516-a11a-477e-9f95-c1ade856b3b2" />
+
 <br> 
 🚀 Getting StartedFollow these steps to get the project up and running locally.
 <br> 
